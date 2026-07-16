@@ -18,9 +18,12 @@ publishes it into ~Mihir-Null.github.io/docs~ on every push to ~main~. The
 github.io repo keeps only served artifacts (~docs/~, ~CNAME~, ~.well-known/~,
 ~LICENSE~, ~README~); its former Next.js source is removed.
 
-- Mechanism: ~.github/workflows/deploy.yml~ uses
-  ~peaceiris/actions-gh-pages@v4~ with ~external_repository~, publishing
-  ~./out~ to ~docs/~ and writing ~CNAME: nullis.me~.
+- Mechanism: ~.github/workflows/deploy.yml~ clones github.io, replaces its
+  ~docs/~ with the fresh ~./out~ export (plus ~CNAME: nullis.me~ and
+  ~.nojekyll~), and pushes with a plain git step authenticated by
+  GH_PAGES_DEPLOY_TOKEN. A third-party publish action was dropped because the
+  cross-repo Pages actions are stuck on the deprecated Node 20 runtime; owning
+  the ~12-line git step keeps the whole workflow on Node 24.
 - The résumé mirrors (resume.json, public/resume.html) regenerate during
   ~yarn export~ via ~prebuild~, so a deploy always reflects resume.org.
 
