@@ -19,21 +19,38 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '24'
       - name: Install dependencies
         run: yarn install --frozen-lockfile
       - name: Build static export (regenerates resume.json + resume.html first)
         run: yarn export
+      # Publish with a plain git push instead of a third-party action: the only
+      # actions that support cross-repo Pages publishing are stuck on the Node 20
+      # runtime, so we own this step. It clones github.io, replaces docs/ with the
+      # fresh export, and pushes — using GH_PAGES_DEPLOY_TOKEN for auth.
       - name: Publish to github.io/docs
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          personal_token: ${{ secrets.GH_PAGES_DEPLOY_TOKEN }}
-          external_repository: Mihir-Null/Mihir-Null.github.io
-          publish_branch: main
-          publish_dir: ./out
-          destination_dir: docs
-          cname: nullis.me
-          full_commit_message: 'Deploy from MiTerm ${{ github.sha }}'
+        env:
+          DEPLOY_TOKEN: ${{ secrets.GH_PAGES_DEPLOY_TOKEN }}
+        run: |
+          set -euo pipefail
+          touch out/.nojekyll
+          printf 'nullis.me\n' > out/CNAME
+          git clone --depth 1 \
+            "https://x-access-token:${DEPLOY_TOKEN}@github.com/Mihir-Null/Mihir-Null.github.io.git" \
+            target
+          rm -rf target/docs
+          mkdir -p target/docs
+          cp -a out/. target/docs/
+          cd target
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Deploy from MiTerm ${GITHUB_SHA}"
+            git push origin HEAD:main
+          fi
