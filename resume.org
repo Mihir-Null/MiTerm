@@ -280,7 +280,6 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 :END:
 - degree :: B.S. Computer Science (Honors, Quantum Information track)
 - degree :: B.S. Physics (Honors)
-- honor :: Goldwater Scholarship nominee
 - honor :: Dean's List, Fall 2023 to Fall 2025
 - honor :: Angelo Bardasis Scholarship
 - honor :: John D. Gannon Scholarship
