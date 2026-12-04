@@ -1,0 +1,32 @@
+:PROPERTIES:
+:ID:       3b8f2c1e-6a4d-4f1b-9c2e-0d7a5e4b8c31
+:END:
+#+TITLE: ADR 0003 — Résumé source moves to cv-pipeline
+#+FILETAGS: :adr:miterm:resume:
+
+Status: proposed (2026-12-04)
+Supersedes: the "resume.org is canonical" part of ADR 0001.
+
+* Context
+Résumé facts lived in three places that drifted apart: this repo's
+~resume.org~, the Google Doc "Mihir Talati Running CV", and the Drive file
+~mihir-talati-cv.toml~. The GPA, UQA role dates and the QMI paper title
+already disagree between them.
+
+* Decision
+~cv.toml~ in the private repo Mihir-Null/cv-pipeline is the one source.
+~cvtool export~ writes ~miterm-resume.org~ (RESUME_SCHEMA 1, stable uuid5
+IDs). That file is copied here as ~resume.org~; everything downstream of it
+(~resume.json~, ~public/resume.html~, the terminal) stays as ADR 0001 and
+0002 describe.
+
+- Only entries marked public in ~cv.toml~ reach this repo.
+- ~resume.org~ becomes a generated mirror: edit ~cv.toml~, then copy.
+- The copy stays manual for now (no cross-repo token, Actions minutes are
+  out). A later change can add a sync job.
+
+* Consequences
+- One place to edit; the site, PDFs, JSON Resume and the Doc agree.
+- Hand edits to ~resume.org~ are overwritten on the next copy.
+- Merging a regenerated ~resume.org~ to ~main~ deploys it, so content
+  questions in cv.toml must be settled before merge.
