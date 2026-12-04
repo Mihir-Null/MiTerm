@@ -5,28 +5,28 @@
     "github": "Mihir-Null",
     "linkedin": "mihir-talati-2671a2247",
     "email": "mihirtalati3@gmail.com",
-    "bio": "Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Researcher and developer focused on quantum information, scientific machine learning, and computational physics. Also builds reproducible NixOS systems and a literate org-roam knowledge vault in Emacs. Interested in all things science and technology; hobbies include tinkering with unix and hardware, game development and literature."
+    "bio": "Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Researcher and developer focused on quantum information, scientific machine learning, and computational physics. Also builds reproducible NixOS systems, a custom Emacs setup and a personal knowledge base. Interested in all things science and technology; hobbies include tinkering with unix and hardware, game development and literature."
   },
   "experience": [
     {
       "id": "1cf9ae1a-5245-51fb-920c-7e9ccf16bcbf",
-      "role": "Quantum R&D Intern",
+      "role": "R&D Undergraduate Intern",
       "company": "Sandia National Laboratories",
-      "dates": "Sep 2026 – Present",
-      "subtitle": "Quantum Performance Lab",
+      "dates": "Aug 2026 – Present",
+      "subtitle": "Quantum Performance Lab · with Alicia Magann",
       "bullets": [
         "Syndrome-based qubit calibration with physics-based models and reinforcement learning.",
-        "Control and feedback algorithms for qubit calibration and dynamic circuit compilation.",
+        "Control and feedback algorithms for qubit calibration.",
         "Designs validated in density-matrix simulation before moving to hardware, starting from the repetition code."
       ]
     },
     {
       "id": "d2f604ee-1fba-5099-a258-45a1afdca131",
-      "role": "Research collaborator",
-      "company": "Purdue University collaborators",
+      "role": "Proposed research project",
+      "company": "with B. Avritzer (GMU) and J. Lukens, H.-H. Lu (Purdue)",
       "dates": "Oct 2026 – Present",
       "bullets": [
-        "W-state code for error correction across processors and for calibration."
+        "Proposed project on the W-state code for error correction across processors and for calibration."
       ]
     },
     {
@@ -37,7 +37,7 @@
       "bullets": [
         "Floquet codes from qLDPC codes for distributed architectures.",
         "Simulated and proved properties of Floquet schedules for bivariate bicycle and honeycomb codes in Lean and Python.",
-        "Developed a ZX-calculus algorithm for distance-preserving floquetization."
+        "Implemented the Rodatz, Poór and Kissinger ZX-calculus floquetization algorithm as a compiler and applied it to bivariate bicycle codes."
       ]
     },
     {
@@ -45,7 +45,7 @@
       "role": "Undergraduate Researcher",
       "company": "Joint Center for Quantum Information and Computer Science (QuICS)",
       "dates": "Sep 2025 – Present",
-      "subtitle": "with Victor V. Albert",
+      "subtitle": "with Victor V. Albert and Shubham Jain",
       "tech": [
         "Python",
         "Galois",
@@ -65,7 +65,7 @@
       "role": "REU Student",
       "company": "REU-CAAR at QuICS, University of Maryland",
       "dates": "Jun 2025 – Aug 2025",
-      "subtitle": "with Victor V. Albert",
+      "subtitle": "with Victor V. Albert and Shubham Jain",
       "bullets": [
         "Started the qutrit quadratic residue CSS code project, which continues as my QuICS research."
       ]
@@ -89,6 +89,7 @@
         "Designed and evaluated the loss functions (KL divergence, MMD).",
         "Compared optimizers (COBYLA, SPSA, PyBADS, Powell) and embeddings.",
         "Implemented the circuits and simulations.",
+        "Pure-state tomography with simulator targets, plus a 3-qubit GHZ check on IBM Brisbane (0.968 fidelity) and IonQ Forte (0.933).",
         "Ran 2000+ experiments on HPC across multiple GPUs (Qiskit, Aer, MPI, Numba, PyTorch)."
       ]
     },
@@ -109,7 +110,7 @@
       "bullets": [
         "ML and gradient-based optimization for linac beamline design.",
         "Beamline optimization with MAD-X, Elegant and pyAT.",
-        "Betatron motion simulations and animations used in outreach to high school students."
+        "Betatron motion simulations and animations (PHYS 273H honors project)."
       ]
     },
     {
@@ -117,9 +118,10 @@
       "role": "Undergraduate Researcher",
       "company": "FIRE Quantum Machine Learning, University of Maryland",
       "dates": "Aug 2023 – Dec 2024",
+      "subtitle": "with Shabnam Jabeen and Jinghong Yang",
       "bullets": [
         "Quantum CNN kernels and barren-plateau mitigation for QAOA.",
-        "Led a team that built a hybrid COBYLA to SPSA optimizer for QAOA Max-Cut on simulated IBM hardware."
+        "Member of a student team that built a hybrid COBYLA to SPSA optimizer for QAOA Max-Cut on simulated IBM hardware."
       ]
     },
     {
@@ -139,21 +141,66 @@
   ],
   "projects": [
     {
-      "id": "cc3771fc-2561-5290-bed3-179b41cfaba3",
-      "name": "Lean 4 formalization of quantum error correction",
-      "timeline": "2025 – Present",
+      "id": "b733f1a5-18f9-528b-a9c7-7769c5f6888c",
+      "name": "Open-source contributions",
+      "timeline": "Sep 2026 – Present",
       "bullets": [
-        "Machine-checked proofs for GF(3) CSS codes and Floquet schedule properties."
+        "Merged pull requests to LeopardWM, nixos-unified and agent-shell-manager; a LeopardWM workspace widget for yasb is in review.",
+        "LeopardWM: hotkey export to the PowerToys Shortcut Guide, and opt-in workspace state with monitor-targeted switching."
+      ]
+    },
+    {
+      "id": "28ec909f-d378-599b-a276-457767504ecf",
+      "name": "wslg-resize-fix",
+      "timeline": "Oct 2026",
+      "tech": [
+        "C",
+        "Weston",
+        "WSL"
+      ],
+      "bullets": [
+        "Patched Weston modules and a helper so WSLg windows follow moves and resizes from Windows tiling window managers."
+      ]
+    },
+    {
+      "id": "4c50a3a4-c8f3-5672-ae71-b2fa4efb1a2f",
+      "name": "kittymacs",
+      "timeline": "Jun 2026 – Present",
+      "tech": [
+        "Emacs Lisp"
+      ],
+      "bullets": [
+        "My own Emacs configuration, built on meow modal editing."
+      ]
+    },
+    {
+      "id": "8d5a1e21-14fb-5f88-9022-d3cb0cc88da8",
+      "name": "EmptyNet",
+      "timeline": "Apr 2026 – Present",
+      "tech": [
+        "Nix",
+        "NixOS",
+        "Org"
+      ],
+      "bullets": [
+        "Literate Nix flake that configures my machines and homelab, documented as an Org wiki."
+      ]
+    },
+    {
+      "id": "cc3771fc-2561-5290-bed3-179b41cfaba3",
+      "name": "Lean 4 proofs for Floquet and bivariate bicycle codes",
+      "timeline": "Jul 2026 – Aug 2026",
+      "bullets": [
+        "Lean 4 proofs of bivariate bicycle code orthogonality and Floquet rewrite rules."
       ]
     },
     {
       "id": "cd6b36e1-6711-5971-ab0c-c526f72d8890",
       "name": "Tiq Taq Two",
       "timeline": "2026 – Present",
-      "subtitle": "In progress",
       "bullets": [
-        "Quantum tic-tac-toe learning game for the web with online multiplayer lobbies.",
-        "Deployed on GitHub Pages with a self-hosted lobby server."
+        "Quantum tic-tac-toe learning game for the web with online multiplayer.",
+        "Live on GitHub Pages with peer-to-peer rooms and an optional lobby server."
       ]
     },
     {
@@ -161,13 +208,13 @@
       "name": "Self-hosted services and agents",
       "timeline": "Feb 2026 – Present",
       "bullets": [
-        "LiteLLM router, agent orchestrator, Canvas LMS MCP server and Nix self-modification.",
+        "LiteLLM router, agent orchestrator, Canvas LMS MCP server, and a Nix MCP server that lets agents manage packages and the operating system.",
         "Proxmox, LXC and NixOS server that also runs network services for UQA and the Quantum Coalition."
       ]
     },
     {
       "id": "6ef7b3f2-d865-5c73-a50d-51247e5a7a75",
-      "name": "Rust and WGPU 3D renderer",
+      "name": "Rust and WGPU 3D renderer (CMSC 427 project)",
       "timeline": "Jan 2026 – May 2026",
       "bullets": [
         "Full 3D scene with native and WebAssembly builds."
@@ -181,15 +228,24 @@
         "Challenge design with The Coding School and Xanadu.",
         "Circuit placement and routing track.",
         "ANNNI model phase diagram under depolarizing noise in PennyLane.",
+        "Built and hosted the challenge autograder and leaderboard.",
         "Bitcamp 2026 had 662 participants and awarded 37 prizes."
       ]
     },
     {
+      "id": "5bcbaecd-19e6-5e34-8dd9-db53b4fd8fa4",
+      "name": "Bitcamp 2025 quantum track",
+      "timeline": "Mar 2025 – Apr 2025",
+      "bullets": [
+        "Led the Undergraduate Quantum Association's coordination with The Coding School for the quantum track."
+      ]
+    },
+    {
       "id": "acb4ff07-4610-546c-b866-3ffb57813ed3",
-      "name": "Magic state distillation for QR CSS codes",
+      "name": "Magic state distillation for QR CSS codes (CMSC 657)",
       "timeline": "Sep 2025 – Dec 2025",
       "bullets": [
-        "Distillation protocols for the qutrit quadratic residue code family."
+        "Course project with a classmate: distillation yields for qubit doubled quadratic-residue CSS code families under a simple noise model."
       ]
     },
     {
@@ -197,13 +253,13 @@
       "name": "PolyChristoffelNet",
       "timeline": "Sep 2025 – Dec 2025",
       "bullets": [
-        "Learns Christoffel symbols as polynomials to model relativistic dynamics, stable through degenerate metric signatures."
+        "Interpretable dynamics model that learns Christoffel symbols as low-degree polynomials, with metric reconstruction (course project)."
       ]
     },
     {
       "id": "ac212ce3-7b72-5233-8cac-cc9394929f63",
       "name": "MIT iQuHack 2025, QuEra challenge",
-      "timeline": "2025",
+      "timeline": "Feb 2025",
       "subtitle": "Honorable Mention",
       "tech": [
         "Python",
@@ -246,20 +302,24 @@
     },
     {
       "id": "ea30e256-925a-5eec-9572-9b29d4cea32b",
-      "name": "Club administration automation app",
-      "timeline": "Nov 2024 – Feb 2025",
+      "name": "Sawed-off Socials",
+      "timeline": "Jan 2025 – Sep 2026",
       "tech": [
         "Python",
-        "Selenium",
+        "FastAPI",
         "Discord.py",
-        "REST APIs",
-        "OAuth 2.0"
+        "Google APIs",
+        "Instagram API",
+        "React",
+        "Docker"
       ],
-      "bullets": []
+      "bullets": [
+        "Club administration app: Discord bot, social media posting and Google integrations for student organizations."
+      ]
     },
     {
       "id": "57437f43-e44c-5eba-89c1-e41a4c69b278",
-      "name": "Housing market neural network",
+      "name": "Housing market neural network (CMSC 320 team project)",
       "timeline": "Jun 2024 – Jul 2024",
       "tech": [
         "Python",
@@ -283,7 +343,7 @@
         "Blender"
       ],
       "bullets": [
-        "Two published platformer games and a procedural map generation package for Unity."
+        "Two published platformer games and a random-walk procedural map generator for Unity."
       ]
     }
   ],
@@ -292,7 +352,7 @@
       "id": "0fd977a1-e7dc-563a-8843-75fbae45a77f",
       "school": "University of Maryland, College Park",
       "gpa": "3.83",
-      "graduation": "May 2027",
+      "graduation": "Summer 2027",
       "degrees": [
         "B.S. Computer Science (Honors, Quantum Information track)",
         "B.S. Physics (Honors)"
@@ -300,21 +360,24 @@
       "honors": [
         "Dean's List, Fall 2023 to Fall 2025",
         "Angelo Bardasis Scholarship (Spring 2025)",
-        "John D. Gannon Scholarship",
+        "John D. Gannon Scholarship (2025-26)",
+        "UMIACS Student Award (2024-25)",
+        "Sarah Winnemucca Award nominee",
         "Brendan Iribe Endowed Scholarship (2026-27)",
         "Honorable Mention, MIT iQuHack 2025 (QuEra challenge)",
         "2nd place, Mindbox National Design Championship",
         "National Finalist, Mindbox"
       ],
       "coursework": [
-        "Graduate Quantum Computing",
+        "Graduate Quantum Information Processing",
         "Quantum Mechanics II",
         "Honors Advanced Modern Physics",
         "Computational Physics",
         "Algorithms",
         "Advanced Data Structures",
         "Natural Language Processing",
-        "Differentiable Programming for Agentic AI",
+        "Differentiable Programming",
+        "Data Science",
         "CS Honors Seminar"
       ]
     }
@@ -328,7 +391,7 @@
       "bullets": [
         "Earlier: Industry Chair (Aug 2024 – Aug 2025); Liaison (Jan 2024 – Aug 2024).",
         "Leads the technical side.",
-        "Helped run QRISE (200+ international participants).",
+        "Helped run QRISE 2024 (200+ international participants).",
         "Helped run the QC-FLIQ hackathon with the UN and ITU (500+ attendees)."
       ]
     },
@@ -339,7 +402,8 @@
       "dates": "Jan 2024 – Present",
       "bullets": [
         "Earlier: President (Jan 2025 – Aug 2026); Officer (Jan 2024 – Jan 2025).",
-        "Organized the Quantum Leap Career Nexus (240+ attendees in 2024) with IBM, Microsoft, Amazon Braket and IonQ."
+        "Helped organize the Quantum Leap Career Nexus with UMD's RQS institute in 2024 (240+ attendees), led UQA's part as President in 2025 (400+) and helped organize it in 2026 (650+).",
+        "Brought in employers including IBM, Microsoft, Amazon Braket and IonQ."
       ]
     },
     {
@@ -356,7 +420,7 @@
     {
       "id": "987c5f35-ff19-5bea-b6a1-32ffa7c270a5",
       "title": "Quantum Machine Learning for State Tomography Using Classical Data",
-      "status": "Quantum Machine Intelligence 8, 40. 2026. 6 authors",
+      "status": "Quantum Machine Intelligence 8, 40. 2026. 6 authors. arXiv:2507.01246",
       "bullets": []
     },
     {
@@ -368,7 +432,7 @@
     {
       "id": "f0d814de-76bf-5f2e-840c-59dfe136c8cd",
       "title": "A Very Quick Guide to Special Relativity",
-      "status": "Self-published. 2021",
+      "status": "Self-published. 2021. 750+ downloads",
       "bullets": []
     }
   ],
@@ -386,7 +450,6 @@
       "C",
       "C#",
       "Rust",
-      "Go",
       "Java",
       "JavaScript",
       "TypeScript",
@@ -395,14 +458,17 @@
       "SQL",
       "Verilog",
       "Bash",
-      "Lean 4"
+      "Lean 4",
+      "Nix",
+      "Emacs Lisp",
+      "Racket"
     ],
     "quantum": [
       "Qiskit",
       "Aer",
       "Cirq",
       "PennyLane",
-      "Q#",
+      "TensorFlow Quantum",
       "Bloqade",
       "ZX calculus",
       "SageMath",
