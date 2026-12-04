@@ -44,7 +44,7 @@
       "id": "80a39ecb-17f5-5aee-9483-181ec82f23f4",
       "role": "Undergraduate Researcher",
       "company": "Joint Center for Quantum Information and Computer Science (QuICS)",
-      "dates": "Jun 2025 – Present",
+      "dates": "Sep 2025 – Present",
       "subtitle": "with Victor V. Albert",
       "tech": [
         "Python",
@@ -58,6 +58,16 @@
         "Proved transversal Clifford and T gates for the qutrit code family.",
         "Wrote a parallel search for self-orthogonality and code distance (Galois, NumPy, Magma, SageMath).",
         "Manuscript in progress."
+      ]
+    },
+    {
+      "id": "75515982-f9ca-5f66-80c9-e2559d82286c",
+      "role": "REU Student",
+      "company": "REU-CAAR at QuICS, University of Maryland",
+      "dates": "Jun 2025 – Aug 2025",
+      "subtitle": "with Victor V. Albert",
+      "bullets": [
+        "Started the qutrit quadratic residue CSS code project, which continues as my QuICS research."
       ]
     },
     {
@@ -78,7 +88,7 @@
         "Variational circuits that reconstruct quantum states from classical measurement data.",
         "Designed and evaluated the loss functions (KL divergence, MMD).",
         "Compared optimizers (COBYLA, SPSA, PyBADS, Powell) and embeddings.",
-        "Implemented the circuits and simulations end to end.",
+        "Implemented the circuits and simulations.",
         "Ran 2000+ experiments on HPC across multiple GPUs (Qiskit, Aer, MPI, Numba, PyTorch)."
       ]
     },
@@ -114,7 +124,7 @@
     },
     {
       "id": "ba9a3ef3-4cf7-5c0c-9d0f-b014dc1c7309",
-      "role": "Intern",
+      "role": "Software Engineering Intern",
       "company": "JODO PAY",
       "dates": "Jun 2022 – Jul 2022",
       "tech": [
@@ -170,7 +180,8 @@
       "bullets": [
         "Challenge design with The Coding School and Xanadu.",
         "Circuit placement and routing track.",
-        "ANNNI model phase diagram under depolarizing noise in PennyLane."
+        "ANNNI model phase diagram under depolarizing noise in PennyLane.",
+        "Bitcamp 2026 had 662 participants and awarded 37 prizes."
       ]
     },
     {
@@ -216,8 +227,8 @@
         "MATLAB"
       ],
       "bullets": [
-        "6D and 9D Kalman filters feeding the airbrake control system.",
-        "Team won the 2024 Spaceport Cup."
+        "Six- and nine-state Kalman filters fusing multi-sensor telemetry for rocket position estimation.",
+        "Team won the 2024 Spaceport America Cup."
       ]
     },
     {
@@ -230,7 +241,7 @@
         "scikit-learn"
       ],
       "bullets": [
-        "Haar cascade vision for a quadruped robot on an Nvidia Jetson."
+        "Haar cascade vision for Testudog, the club's quadruped robot, on an Nvidia Jetson."
       ]
     },
     {
@@ -288,9 +299,9 @@
       ],
       "honors": [
         "Dean's List, Fall 2023 to Fall 2025",
-        "Angelo Bardasis Scholarship",
+        "Angelo Bardasis Scholarship (Spring 2025)",
         "John D. Gannon Scholarship",
-        "Brendan Iribe Endowed Scholarship",
+        "Brendan Iribe Endowed Scholarship (2026-27)",
         "Honorable Mention, MIT iQuHack 2025 (QuEra challenge)",
         "2nd place, Mindbox National Design Championship",
         "National Finalist, Mindbox"
@@ -313,9 +324,9 @@
       "id": "060585de-15d7-5282-8d83-8f4b021cdc1c",
       "role": "Vice President",
       "org": "Quantum Coalition",
-      "dates": "Aug 2024 – Present",
+      "dates": "Jan 2024 – Present",
       "bullets": [
-        "Earlier: Industry Chair (Aug 2024 – Aug 2025).",
+        "Earlier: Industry Chair (Aug 2024 – Aug 2025); Liaison (Jan 2024 – Aug 2024).",
         "Leads the technical side.",
         "Helped run QRISE (200+ international participants).",
         "Helped run the QC-FLIQ hackathon with the UN and ITU (500+ attendees)."
@@ -327,7 +338,7 @@
       "org": "Undergraduate Quantum Association, UMD",
       "dates": "Jan 2024 – Present",
       "bullets": [
-        "Earlier: President (Jan 2025 – 2026); Officer (Jan 2024 – Jan 2025).",
+        "Earlier: President (Jan 2025 – Aug 2026); Officer (Jan 2024 – Jan 2025).",
         "Organized the Quantum Leap Career Nexus (240+ attendees in 2024) with IBM, Microsoft, Amazon Braket and IonQ."
       ]
     },
@@ -345,7 +356,7 @@
     {
       "id": "987c5f35-ff19-5bea-b6a1-32ffa7c270a5",
       "title": "Quantum Machine Learning for State Tomography Using Classical Data",
-      "status": "Quantum Machine Intelligence 8, 40. 2026. Fourth of 6 authors",
+      "status": "Quantum Machine Intelligence 8, 40. 2026. 6 authors",
       "bullets": []
     },
     {

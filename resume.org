@@ -60,7 +60,7 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 :ROLE: Undergraduate Researcher
 :COMPANY: Joint Center for Quantum Information and Computer Science (QuICS)
 :SUBTITLE: with Victor V. Albert
-:DATES: Jun 2025 – Present
+:DATES: Sep 2025 – Present
 :END:
 - tech :: Python
 - tech :: Galois
@@ -71,6 +71,16 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - Proved transversal Clifford and T gates for the qutrit code family.
 - Wrote a parallel search for self-orthogonality and code distance (Galois, NumPy, Magma, SageMath).
 - Manuscript in progress.
+
+** REU Student — REU-CAAR at QuICS, University of Maryland
+:PROPERTIES:
+:ID:       75515982-f9ca-5f66-80c9-e2559d82286c
+:ROLE: REU Student
+:COMPANY: REU-CAAR at QuICS, University of Maryland
+:SUBTITLE: with Victor V. Albert
+:DATES: Jun 2025 – Aug 2025
+:END:
+- Started the qutrit quadratic residue CSS code project, which continues as my QuICS research.
 
 ** Undergraduate Researcher — University of Maryland
 :PROPERTIES:
@@ -89,7 +99,7 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - Variational circuits that reconstruct quantum states from classical measurement data.
 - Designed and evaluated the loss functions (KL divergence, MMD).
 - Compared optimizers (COBYLA, SPSA, PyBADS, Powell) and embeddings.
-- Implemented the circuits and simulations end to end.
+- Implemented the circuits and simulations.
 - Ran 2000+ experiments on HPC across multiple GPUs (Qiskit, Aer, MPI, Numba, PyTorch).
 
 ** Undergraduate Researcher — IREAP, Bright Beams Collective
@@ -120,10 +130,10 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - Quantum CNN kernels and barren-plateau mitigation for QAOA.
 - Led a team that built a hybrid COBYLA to SPSA optimizer for QAOA Max-Cut on simulated IBM hardware.
 
-** Intern — JODO PAY
+** Software Engineering Intern — JODO PAY
 :PROPERTIES:
 :ID:       ba9a3ef3-4cf7-5c0c-9d0f-b014dc1c7309
-:ROLE: Intern
+:ROLE: Software Engineering Intern
 :COMPANY: JODO PAY
 :DATES: Jun 2022 – Jul 2022
 :END:
@@ -177,6 +187,7 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - Challenge design with The Coding School and Xanadu.
 - Circuit placement and routing track.
 - ANNNI model phase diagram under depolarizing noise in PennyLane.
+- Bitcamp 2026 had 662 participants and awarded 37 prizes.
 
 ** Magic state distillation for QR CSS codes
 :PROPERTIES:
@@ -218,8 +229,8 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - tech :: C
 - tech :: C++
 - tech :: MATLAB
-- 6D and 9D Kalman filters feeding the airbrake control system.
-- Team won the 2024 Spaceport Cup.
+- Six- and nine-state Kalman filters fusing multi-sensor telemetry for rocket position estimation.
+- Team won the 2024 Spaceport America Cup.
 
 ** Robotics@UMD
 :PROPERTIES:
@@ -230,7 +241,7 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - tech :: Python
 - tech :: OpenCV
 - tech :: scikit-learn
-- Haar cascade vision for a quadruped robot on an Nvidia Jetson.
+- Haar cascade vision for Testudog, the club's quadruped robot, on an Nvidia Jetson.
 
 ** Club administration automation app
 :PROPERTIES:
@@ -281,9 +292,9 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 - degree :: B.S. Computer Science (Honors, Quantum Information track)
 - degree :: B.S. Physics (Honors)
 - honor :: Dean's List, Fall 2023 to Fall 2025
-- honor :: Angelo Bardasis Scholarship
+- honor :: Angelo Bardasis Scholarship (Spring 2025)
 - honor :: John D. Gannon Scholarship
-- honor :: Brendan Iribe Endowed Scholarship
+- honor :: Brendan Iribe Endowed Scholarship (2026-27)
 - honor :: Honorable Mention, MIT iQuHack 2025 (QuEra challenge)
 - honor :: 2nd place, Mindbox National Design Championship
 - honor :: National Finalist, Mindbox
@@ -303,9 +314,9 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 :ID:       060585de-15d7-5282-8d83-8f4b021cdc1c
 :ROLE: Vice President
 :ORG: Quantum Coalition
-:DATES: Aug 2024 – Present
+:DATES: Jan 2024 – Present
 :END:
-- Earlier: Industry Chair (Aug 2024 – Aug 2025).
+- Earlier: Industry Chair (Aug 2024 – Aug 2025); Liaison (Jan 2024 – Aug 2024).
 - Leads the technical side.
 - Helped run QRISE (200+ international participants).
 - Helped run the QC-FLIQ hackathon with the UN and ITU (500+ attendees).
@@ -317,7 +328,7 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 :ORG: Undergraduate Quantum Association, UMD
 :DATES: Jan 2024 – Present
 :END:
-- Earlier: President (Jan 2025 – 2026); Officer (Jan 2024 – Jan 2025).
+- Earlier: President (Jan 2025 – Aug 2026); Officer (Jan 2024 – Jan 2025).
 - Organized the Quantum Leap Career Nexus (240+ attendees in 2024) with IBM, Microsoft, Amazon Braket and IonQ.
 
 ** Co-founder and President — ACM at UMD
@@ -334,7 +345,7 @@ Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Res
 :PROPERTIES:
 :ID:       987c5f35-ff19-5bea-b6a1-32ffa7c270a5
 :TITLE: Quantum Machine Learning for State Tomography Using Classical Data
-:STATUS: Quantum Machine Intelligence 8, 40. 2026. Fourth of 6 authors
+:STATUS: Quantum Machine Intelligence 8, 40. 2026. 6 authors
 :END:
 
 ** Qutrit CSS codes from quadratic residue codes
