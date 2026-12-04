@@ -10,16 +10,16 @@ Deciders: Mihir Talati (navigator), agent (driver)
 * Context
 ADR 0001 set MiTerm as the canonical app and Mihir-Null.github.io as build
 output only. The site is served by GitHub Pages from ~Mihir-Null.github.io~'s
-~docs/~ folder on ~main~, at the custom domain null-set.dev (nullis.me until Dec 2026).
+~docs/~ folder on ~main~, at mihir-null.github.io with no custom domain (nullis.me until Dec 2026).
 
 * Decision
 MiTerm builds a static export (~yarn export~ → ~out/~) and a GitHub Action
 publishes it into ~Mihir-Null.github.io/docs~ on every push to ~main~. The
-github.io repo keeps only served artifacts (~docs/~, ~CNAME~, ~.well-known/~,
+github.io repo keeps only served artifacts (~docs/~, ~.well-known/~,
 ~LICENSE~, ~README~); its former Next.js source is removed.
 
 - Mechanism: ~.github/workflows/deploy.yml~ clones github.io, replaces its
-  ~docs/~ with the fresh ~./out~ export (plus ~CNAME: null-set.dev~ and
+  ~docs/~ with the fresh ~./out~ export (plus
   ~.nojekyll~), and pushes with a plain git step authenticated by
   GH_PAGES_DEPLOY_TOKEN. A third-party publish action was dropped because the
   cross-repo Pages actions are stuck on the deprecated Node 20 runtime; owning
@@ -43,4 +43,4 @@ build keeps serving.
 - A one-time manual export seeded github.io/docs with the redesigned build so
   the change is reviewable without waiting on the token.
 - Vercel config (~vercel.json~) is retained for optional preview deploys of the
-  canonical app; it does not affect the null-set.dev production path.
+  canonical app; it does not affect the production path.
