@@ -18,7 +18,7 @@ resume.json           declared mirror — generated, never hand-edited
    └─► resume.html     plain page reads resume.json
    │  next build && export
    ▼
-docs/ (github.io)     build output — GitHub Pages, CNAME nullis.me
+docs/ (github.io)     build output — GitHub Pages at mihir-null.github.io, no CNAME
 #+end_example
 
 * Mirror table (praxis: Mirrors and Canaries)
