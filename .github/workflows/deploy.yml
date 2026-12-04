@@ -1,5 +1,5 @@
 # Build the static export and publish it to the Mihir-Null.github.io repo,
-# which serves GitHub Pages (custom domain nullis.me) from its docs/ folder.
+# which serves GitHub Pages (custom domain null-set.dev) from its docs/ folder.
 # MiTerm is the canonical source; github.io holds build output only.
 #
 # REQUIRED SECRET: GH_PAGES_DEPLOY_TOKEN
@@ -37,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           touch out/.nojekyll
-          printf 'nullis.me\n' > out/CNAME
+          printf 'null-set.dev\n' > out/CNAME
           git clone --depth 1 \
             "https://x-access-token:${DEPLOY_TOKEN}@github.com/Mihir-Null/Mihir-Null.github.io.git" \
             target
