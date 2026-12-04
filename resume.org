@@ -1,125 +1,84 @@
 :PROPERTIES:
-:ID:       9e39c816-2584-4004-a47d-d12edd3ed346
+:ID:       9bbadae1-9886-5d4e-bfd9-ef72a2ef4e26
 :RESUME_SCHEMA: 1
 :END:
-#+TITLE: Mihir Talati — Résumé (Canonical Source)
+#+TITLE: Mihir Talati — Résumé (generated)
 #+FILETAGS: :resume:
 
 # ============================================================================
-# CANONICAL RESUME SOURCE — SINGLE SOURCE OF TRUTH
-#
-# This file is the one authoritative home for every résumé fact. The terminal
-# (ls / sumfetch / summary) and the plain résumé page (resume.html) are both
-# generated from `resume.json`, which is a DECLARED MIRROR of this file:
-#
-#     node scripts/org-to-json.mjs resume.org resume.json   (org  -> json)
-#     node scripts/build-resume-html.mjs                    (json -> resume.html)
-#
-# Flow is one-way. Never hand-edit resume.json or public/resume.html; edit THIS
-# file and regenerate. CI re-runs the parser and fails on any diff (the canary).
-#
-# SCHEMA (RESUME_SCHEMA: 1):
-#   * Section         top-level headings name the sections below.
-#   ** Item           each item is a roam node: its own :ID: + scalar fields in
-#                     a :PROPERTIES: drawer (role/company/dates/subtitle/…).
-#   - bullet          plain list items become the item's `bullets` array.
-#   - tech :: X       tech tags for a card (experience/projects).
-#   - degree/honor/course :: X   education sub-lists.
-# Add an item by copying an item heading, minting a fresh :ID: (org-id-get-create
-# or uuidgen), and filling the drawer + bullets.
+# GENERATED FILE — do not edit. Source of truth: cv.toml in Mihir-Null/cv-pipeline.
+# Regenerate there with `just site PATH/TO/MiTerm`, then run `yarn resume:build`
+# here and commit resume.org, resume.json and public/resume.html together.
+# See docs/decisions/0003-resume-source-cv-pipeline.org.
 # ============================================================================
 
 * Profile
 :PROPERTIES:
 :NAME:     Mihir Talati
-:GITHUB:   Mihir-Null
+:GITHUB: Mihir-Null
 :LINKEDIN: mihir-talati-2671a2247
-:EMAIL:    mihirtalati3@gmail.com
-:PHONE:    (240)-351-1014
-:CITIZENSHIP: US
+:EMAIL: mihirtalati3@gmail.com
 :END:
-Student at UMD pursuing dual Honors degrees in Computer Science and Physics.
-Researcher and developer focused on quantum information, scientific machine
-learning, and computational physics. Also builds reproducible NixOS systems and
-a literate org-roam knowledge vault in Emacs. Interested in all things science
-and technology; hobbies include tinkering with unix and hardware, game
-development and literature.
+Student at UMD pursuing dual Honors degrees in Computer Science and Physics. Researcher and developer focused on quantum information, scientific machine learning, and computational physics. Also builds reproducible NixOS systems and a literate org-roam knowledge vault in Emacs. Interested in all things science and technology; hobbies include tinkering with unix and hardware, game development and literature.
 
 * Experience
-** Researcher — CAAR REU (QuICS)
+** Quantum R&D Intern — Sandia National Laboratories
 :PROPERTIES:
-:ID:       809dd6f7-7700-43ae-ac87-ae2ec79ab4ef
-:ROLE:     Researcher
-:COMPANY:  CAAR REU
-:SUBTITLE: Combinatorics, Algorithms, and AI for Real Problems
-:LOCATION: Joint Center for Quantum Information and Computer Science (QuICS)
-:DATES:    Jun 2025 – Present
+:ID:       1cf9ae1a-5245-51fb-920c-7e9ccf16bcbf
+:ROLE: Quantum R&D Intern
+:COMPANY: Sandia National Laboratories
+:SUBTITLE: Quantum Performance Lab
+:DATES: Sep 2026 – Present
+:END:
+- Syndrome-based qubit calibration with physics-based models and reinforcement learning.
+- Control and feedback algorithms for qubit calibration and dynamic circuit compilation.
+- Designs validated in density-matrix simulation before moving to hardware, starting from the repetition code.
+
+** Research collaborator — Purdue University collaborators
+:PROPERTIES:
+:ID:       d2f604ee-1fba-5099-a258-45a1afdca131
+:ROLE: Research collaborator
+:COMPANY: Purdue University collaborators
+:DATES: Oct 2026 – Present
+:END:
+- W-state code for error correction across processors and for calibration.
+
+** Quantum Theory Intern — Leidos
+:PROPERTIES:
+:ID:       87a727af-18b5-5b76-bc2b-845d5755dbd1
+:ROLE: Quantum Theory Intern
+:COMPANY: Leidos
+:DATES: Jun 2026 – Aug 2026
+:END:
+- Floquet codes from qLDPC codes for distributed architectures.
+- Simulated and proved properties of Floquet schedules for bivariate bicycle and honeycomb codes in Lean and Python.
+- Developed a ZX-calculus algorithm for distance-preserving floquetization.
+
+** Undergraduate Researcher — Joint Center for Quantum Information and Computer Science (QuICS)
+:PROPERTIES:
+:ID:       80a39ecb-17f5-5aee-9483-181ec82f23f4
+:ROLE: Undergraduate Researcher
+:COMPANY: Joint Center for Quantum Information and Computer Science (QuICS)
+:SUBTITLE: with Victor V. Albert
+:DATES: Jun 2025 – Present
 :END:
 - tech :: Python
 - tech :: Galois
 - tech :: NumPy
-- tech :: Magma Math
+- tech :: Magma
 - tech :: SageMath
-- Constructing a new family of CSS quantum error-correcting codes for qudits from classical quadratic residue codes.
-- Validated novel fault-tolerant QEC codes using finite field theory and parallel Python tooling on an HPC cluster.
-- Proved transversal Clifford and T gate support and tested self-orthogonality and distance across large search spaces.
+- Fault-tolerant CSS qudit codes from quadratic residue codes over GF(3).
+- Proved transversal Clifford and T gates for the qutrit code family.
+- Wrote a parallel search for self-orthogonality and code distance (Galois, NumPy, Magma, SageMath).
+- Manuscript in progress.
 
-** Undergraduate Researcher — Bright Beams Collective (IREAP)
+** Undergraduate Researcher — University of Maryland
 :PROPERTIES:
-:ID:       4ee96812-4a42-4fce-ab41-223dc3237ed1
-:ROLE:     Undergraduate Researcher
-:COMPANY:  Bright Beams Collective
-:SUBTITLE: IREAP Research Experience for Undergraduates
-:LOCATION: Institute for Research in Electronics and Applied Physics
-:DATES:    Sep 2023 – Dec 2024
-:END:
-- tech :: MAD-X
-- tech :: Elegant
-- tech :: Fusion 360
-- tech :: MATLAB
-- tech :: Ansys Workbench
-- Built custom machine learning and gradient-based optimizers to derive design parameters for a planned beamline.
-- Ran accelerator simulations to analyze lattice stability and beam quality under varied operating configurations.
-- Produced animations of betatron motion for outreach presentations and technical discussions.
-
-** Software Engineering Intern — JODO PAY
-:PROPERTIES:
-:ID:       9ca345ca-c318-4d70-aa4d-8542bc322589
-:ROLE:     Software Engineering Intern
-:COMPANY:  JODO PAY
-:SUBTITLE: Invoicing System Automation
-:DATES:    Jun 2022 – Jul 2022
-:END:
-- tech :: JavaScript
-- tech :: TypeScript
-- tech :: Google Apps Script
-- Automated invoice generation and dispatch for clients, reducing manual processing by 40 staff hours each week.
-- Integrated Google Workspace APIs to manage templates, customer data, and error handling workflows.
-
-* Projects
-** Nyx — Declarative System & Knowledge Infrastructure
-:PROPERTIES:
-:ID:       78995fe0-1a41-429f-92c8-e04da5543290
-:NAME:     Nyx — Declarative System & Knowledge Infrastructure
-:SUBTITLE: Reproducible NixOS + literate org-roam vault
-:TIMELINE: 2024 – Present
-:END:
-- tech :: Nix
-- tech :: NixOS
-- tech :: Home-Manager
-- tech :: Emacs Lisp
-- tech :: Org-mode
-- tech :: org-roam
-- Built a modular, reproducible NixOS system (NyxOS/NyxNet/NyxSys) with declarative host, network, and service boundaries.
-- Designed a distributed org-roam vault — one searchable knowledge graph whose notes live inside each project repo, bound to code via ROAM_REFS.
-- Authored a literate Doom Emacs configuration and agent-driven tooling, codifying an engineering praxis (single source of truth, declared mirrors, atomicity) enforced by CI canaries.
-
-** Quantum State Tomography via QML
-:PROPERTIES:
-:ID:       28f564fa-8ac8-4720-bf5c-cf999186cf6d
-:NAME:     Quantum State Tomography via QML
-:SUBTITLE: GitHub · github.com/Mihir-Null
-:TIMELINE: Sep 2024 – Jul 2025
+:ID:       01d7e75f-55d9-5522-b777-ceed3b7e2b3a
+:ROLE: Undergraduate Researcher
+:COMPANY: University of Maryland
+:SUBTITLE: with Shabnam Jabeen
+:DATES: Sep 2024 – Jul 2025
 :END:
 - tech :: Python
 - tech :: Qiskit
@@ -127,71 +86,156 @@ development and literature.
 - tech :: MPI
 - tech :: Numba
 - tech :: PyTorch
-- Co-developed a variational circuit tomography approach, exploring loss landscapes, embedding strategies, and optimizers.
-- Executed 2,000+ experiments across multi-GPU clusters with a custom orchestrator for reproducible benchmarking.
-- Co-authored "Quantum state reconstruction with variational quantum circuit" (arXiv:2507.01246).
+- Variational circuits that reconstruct quantum states from classical measurement data.
+- Designed and evaluated the loss functions (KL divergence, MMD).
+- Compared optimizers (COBYLA, SPSA, PyBADS, Powell) and embeddings.
+- Implemented the circuits and simulations end to end.
+- Ran 2000+ experiments on HPC across multiple GPUs (Qiskit, Aer, MPI, Numba, PyTorch).
 
-** MIT iQuHack — QuEra Challenge
+** Undergraduate Researcher — IREAP, Bright Beams Collective
 :PROPERTIES:
-:ID:       25c4d9b7-ea24-4af7-8cac-f1855743abc6
-:NAME:     MIT iQuHack — QuEra Challenge
+:ID:       eebb9b5c-d991-5db6-8fa0-b652bc2a6460
+:ROLE: Undergraduate Researcher
+:COMPANY: IREAP, Bright Beams Collective
+:SUBTITLE: with Brian Beaudoin
+:DATES: Sep 2023 – Dec 2024
+:END:
+- tech :: MAD-X
+- tech :: Elegant
+- tech :: pyAT
+- tech :: MATLAB
+- tech :: Fusion 360
+- tech :: Ansys Workbench
+- ML and gradient-based optimization for linac beamline design.
+- Beamline optimization with MAD-X, Elegant and pyAT.
+- Betatron motion simulations and animations used in outreach to high school students.
+
+** Undergraduate Researcher — FIRE Quantum Machine Learning, University of Maryland
+:PROPERTIES:
+:ID:       5d441ff6-9b6d-59d8-a052-4d74b78a8057
+:ROLE: Undergraduate Researcher
+:COMPANY: FIRE Quantum Machine Learning, University of Maryland
+:DATES: Aug 2023 – Dec 2024
+:END:
+- Quantum CNN kernels and barren-plateau mitigation for QAOA.
+- Led a team that built a hybrid COBYLA to SPSA optimizer for QAOA Max-Cut on simulated IBM hardware.
+
+** Intern — JODO PAY
+:PROPERTIES:
+:ID:       ba9a3ef3-4cf7-5c0c-9d0f-b014dc1c7309
+:ROLE: Intern
+:COMPANY: JODO PAY
+:DATES: Jun 2022 – Jul 2022
+:END:
+- tech :: JavaScript
+- tech :: TypeScript
+- tech :: Google Apps Script
+- Automated invoice generation with Google Apps Script and GCP.
+
+* Projects
+** Lean 4 formalization of quantum error correction
+:PROPERTIES:
+:ID:       cc3771fc-2561-5290-bed3-179b41cfaba3
+:NAME: Lean 4 formalization of quantum error correction
+:TIMELINE: 2025 – Present
+:END:
+- Machine-checked proofs for GF(3) CSS codes and Floquet schedule properties.
+
+** Tiq Taq Two
+:PROPERTIES:
+:ID:       cd6b36e1-6711-5971-ab0c-c526f72d8890
+:NAME: Tiq Taq Two
+:SUBTITLE: In progress
+:TIMELINE: 2026 – Present
+:END:
+- Quantum tic-tac-toe learning game for the web with online multiplayer lobbies.
+- Deployed on GitHub Pages with a self-hosted lobby server.
+
+** Self-hosted services and agents
+:PROPERTIES:
+:ID:       caaf80ab-ed63-5260-a9d0-047cb0cccbac
+:NAME: Self-hosted services and agents
+:TIMELINE: Feb 2026 – Present
+:END:
+- LiteLLM router, agent orchestrator, Canvas LMS MCP server and Nix self-modification.
+- Proxmox, LXC and NixOS server that also runs network services for UQA and the Quantum Coalition.
+
+** Rust and WGPU 3D renderer
+:PROPERTIES:
+:ID:       6ef7b3f2-d865-5c73-a50d-51247e5a7a75
+:NAME: Rust and WGPU 3D renderer
+:TIMELINE: Jan 2026 – May 2026
+:END:
+- Full 3D scene with native and WebAssembly builds.
+
+** Bitcamp 2026 quantum track
+:PROPERTIES:
+:ID:       ae8e9958-83e0-53a9-8a68-2295db2eeadb
+:NAME: Bitcamp 2026 quantum track
+:TIMELINE: Apr 2026
+:END:
+- Challenge design with The Coding School and Xanadu.
+- Circuit placement and routing track.
+- ANNNI model phase diagram under depolarizing noise in PennyLane.
+
+** Magic state distillation for QR CSS codes
+:PROPERTIES:
+:ID:       acb4ff07-4610-546c-b866-3ffb57813ed3
+:NAME: Magic state distillation for QR CSS codes
+:TIMELINE: Sep 2025 – Dec 2025
+:END:
+- Distillation protocols for the qutrit quadratic residue code family.
+
+** PolyChristoffelNet
+:PROPERTIES:
+:ID:       2614d01c-d08a-56c5-8e7d-c187b4e6f62b
+:NAME: PolyChristoffelNet
+:TIMELINE: Sep 2025 – Dec 2025
+:END:
+- Learns Christoffel symbols as polynomials to model relativistic dynamics, stable through degenerate metric signatures.
+
+** MIT iQuHack 2025, QuEra challenge
+:PROPERTIES:
+:ID:       ac212ce3-7b72-5233-8cac-cc9394929f63
+:NAME: MIT iQuHack 2025, QuEra challenge
 :SUBTITLE: Honorable Mention
-:TIMELINE: Feb 2025
+:TIMELINE: 2025
 :END:
 - tech :: Python
 - tech :: Qiskit
 - tech :: Cirq
 - tech :: Bloqade
-- tech :: PyTorch
-- tech :: TensorFlow Quantum
-- Designed a compilation pipeline mapping diverse quantum circuits — including QAOA and Steane codes — to QuEra hardware.
-- Optimized pulse sequences for neutral atom instruction sets, contributing to the team's honorable mention finish.
+- Compilation pipeline for a neutral-atom computer running QAOA and Steane code circuits.
+- KAK and tensor network transpilation.
+- Qubit placement and routing with graph coloring and simulated annealing.
 
-** Quantum Machine Learning Research
+** Terrapin Rocket Team
 :PROPERTIES:
-:ID:       5a0897f1-4b2c-4dd4-a68e-8a324822f425
-:NAME:     Quantum Machine Learning Research
-:SUBTITLE: Undergraduate Research Portfolio
-:TIMELINE: Aug 2023 – Dec 2024
-:END:
-- tech :: Python
-- tech :: Qiskit
-- tech :: Cirq
-- tech :: PennyLane
-- tech :: Q#
-- Implemented quantum image processing with parameterized circuit kernels integrated into CNN architectures.
-- Created a hybrid transitional optimizer to mitigate barren plateaus in QAOA, presented at the FYIRE Summit 2024.
-
-** Terrapin Rocket Team — Kalman Filters
-:PROPERTIES:
-:ID:       81fadb40-43da-4f62-805a-686b65bdf5f8
-:NAME:     Terrapin Rocket Team — Kalman Filters
-:SUBTITLE: Guidance, Navigation, and Control
+:ID:       fe6c4cb8-3cbd-52c9-af87-d1a87c041758
+:NAME: Terrapin Rocket Team
 :TIMELINE: Aug 2023 – Jan 2024
 :END:
 - tech :: C
 - tech :: C++
 - tech :: MATLAB
-- Developed six- and nine-state Kalman filters fusing multi-sensor telemetry for rocket position estimation.
-- Supported the team's winning entry at the 2024 Spaceport America Cup.
+- 6D and 9D Kalman filters feeding the airbrake control system.
+- Team won the 2024 Spaceport Cup.
 
-** Robotics @ UMD — Computer Vision
+** Robotics@UMD
 :PROPERTIES:
-:ID:       6fd996da-74d7-4e3c-9ac0-dc6a23d484d4
-:NAME:     Robotics @ UMD — Computer Vision
-:SUBTITLE: Testudog Automation
+:ID:       a016effd-bdfa-54a2-98bb-3e2fed02c662
+:NAME: Robotics@UMD
 :TIMELINE: Aug 2023 – Jan 2024
 :END:
 - tech :: Python
 - tech :: OpenCV
 - tech :: scikit-learn
-- Developed Haar cascade pipelines for the Testudog robotics platform deployed on a Jetson-powered Boston Dynamics Spot.
+- Haar cascade vision for a quadruped robot on an Nvidia Jetson.
 
-** Club Administration Automation
+** Club administration automation app
 :PROPERTIES:
-:ID:       e00b83aa-277b-4379-96aa-989754fefbcb
-:NAME:     Club Administration Automation
-:SUBTITLE: Workflow Automation Suite
+:ID:       ea30e256-925a-5eec-9572-9b29d4cea32b
+:NAME: Club administration automation app
 :TIMELINE: Nov 2024 – Feb 2025
 :END:
 - tech :: Python
@@ -199,14 +243,11 @@ development and literature.
 - tech :: Discord.py
 - tech :: REST APIs
 - tech :: OAuth 2.0
-- Automated Discord announcements, email campaigns, Instagram publishing, and room reservations for university clubs.
-- Currently deployed across multiple organizations to streamline administrative overhead.
 
-** Housing Market Analysis
+** Housing market neural network
 :PROPERTIES:
-:ID:       25053703-72e2-492d-bf8b-4a5953b6160e
-:NAME:     Housing Market Analysis
-:SUBTITLE: Predictive Pricing Models
+:ID:       57437f43-e44c-5eba-89c1-e41a4c69b278
+:NAME: Housing market neural network
 :TIMELINE: Jun 2024 – Jul 2024
 :END:
 - tech :: Python
@@ -215,14 +256,11 @@ development and literature.
 - tech :: NumPy
 - tech :: scikit-learn
 - tech :: SQL
-- Trained feedforward neural networks for price prediction using engineered features derived from public listings and census data.
-- Applied PCA and statistical analysis to identify high-signal attributes and reduce overfitting.
 
-** Independent Game Development
+** Game development
 :PROPERTIES:
-:ID:       bdf83287-24aa-4f55-9a07-e11d6e08e319
-:NAME:     Independent Game Development
-:SUBTITLE: National Game Jam Winner
+:ID:       25c4c987-de5a-5365-9ff9-20fde708ca76
+:NAME: Game development
 :TIMELINE: 2020 – 2023
 :END:
 - tech :: C#
@@ -230,154 +268,157 @@ development and literature.
 - tech :: Unity
 - tech :: Unreal Engine
 - tech :: Blender
-- tech :: Adobe Suite
-- Published two action platformers, including a custom 2D soft-body simulation available via Two Guys Studios on itch.io.
-- Placed second in the 2021 Mindbox National Design Championship; finalist in the 2020 edition.
-- Built a procedural map generation toolkit leveraging noise algorithms and custom pathfinding.
+- Two published platformer games and a procedural map generation package for Unity.
 
 * Education
-** University of Maryland — College Park
+** University of Maryland, College Park
 :PROPERTIES:
-:ID:       86d31d81-d7e2-4035-9441-54badb1724a7
-:SCHOOL:   University of Maryland — College Park
-:SUBTITLE: Computer Science (Honors) · Physics (Honors)
-:GPA:      3.974
+:ID:       0fd977a1-e7dc-563a-8843-75fbae45a77f
+:SCHOOL:   University of Maryland, College Park
+:GPA:      3.83
 :GRADUATION: May 2027
 :END:
-- degree :: B.S. Computer Science (Honors — Quantum Information track)
+- degree :: B.S. Computer Science (Honors, Quantum Information track)
 - degree :: B.S. Physics (Honors)
-- honor :: Angelo Bardasis Scholarship — Physics
-- honor :: John D. Gannon Scholarship — Computer Science
-- honor :: Dean's List — Every Semester
-- course :: Graduate Quantum Information (CMSC657)
-- course :: Computer Science Honors Seminar
-- course :: Differentiable Programming for Agentic AI (CMSC498Z)
-- course :: Natural Language Processing (CMSC470)
-- course :: Data Science (CMSC320)
-- course :: Design & Analysis of Algorithms (CMSC451)
-- course :: Object-Oriented Programming in Java (CMSC132)
-- course :: Applied Probability & Statistics (STAT400)
-- course :: Honors Advanced Modern Physics (PHYS400)
-- course :: Quantum Mechanics II (PHYS402)
-- course :: Accelerator Simulation
-- course :: Multivariate Calculus
-- course :: Linear Algebra
-- course :: Differential Equations
+- honor :: Goldwater Scholarship nominee
+- honor :: Dean's List, Fall 2023 to Fall 2025
+- honor :: Angelo Bardasis Scholarship
+- honor :: John D. Gannon Scholarship
+- honor :: Brendan Iribe Endowed Scholarship
+- honor :: Honorable Mention, MIT iQuHack 2025 (QuEra challenge)
+- honor :: 2nd place, Mindbox National Design Championship
+- honor :: National Finalist, Mindbox
+- course :: Graduate Quantum Computing
+- course :: Quantum Mechanics II
+- course :: Honors Advanced Modern Physics
+- course :: Computational Physics
+- course :: Algorithms
+- course :: Advanced Data Structures
+- course :: Natural Language Processing
+- course :: Differentiable Programming for Agentic AI
+- course :: CS Honors Seminar
 
 * Organizations
 ** Vice President — Quantum Coalition
 :PROPERTIES:
-:ID:       9ed6f6b0-5389-485f-aa00-e6c934737e3d
-:ROLE:     Vice President
-:ORG:      Quantum Coalition
-:DATES:    Jan 2024 – Present
+:ID:       060585de-15d7-5282-8d83-8f4b021cdc1c
+:ROLE: Vice President
+:ORG: Quantum Coalition
+:DATES: Aug 2024 – Present
 :END:
-- Promoted to Vice President after serving as Industry Chair (Jan 2024 – Aug 2025).
-- Co-organized the QRISE research competition with 200+ international participants.
-- Partnered with the UN and ITU to deliver the QC-FLIQ hackathon for the International Year of Quantum (500+ attendees).
+- Earlier: Industry Chair (Aug 2024 – Aug 2025).
+- Leads the technical side.
+- Helped run QRISE (200+ international participants).
+- Helped run the QC-FLIQ hackathon with the UN and ITU (500+ attendees).
 
-** President — Undergraduate Quantum Association
+** Technical Director — Undergraduate Quantum Association, UMD
 :PROPERTIES:
-:ID:       c458048e-95be-4726-9345-b4af7650ba4d
-:ROLE:     President
-:ORG:      Undergraduate Quantum Association
-:DATES:    Jan 2025 – Present
+:ID:       03f3a71a-ddf8-517c-93a4-8ccc692dbe45
+:ROLE: Technical Director
+:ORG: Undergraduate Quantum Association, UMD
+:DATES: Jan 2024 – Present
 :END:
-- Led organizational strategy, programming, and outreach after serving as an officer since 2020.
-- Produced the Quantum Leap Career Nexus with 240+ attendees and partners including IBM, Microsoft, and IonQ.
+- Earlier: President (Jan 2025 – 2026); Officer (Jan 2024 – Jan 2025).
+- Organized the Quantum Leap Career Nexus (240+ attendees in 2024) with IBM, Microsoft, Amazon Braket and IonQ.
 
-** Co-Founder — ACM@UMD
+** Co-founder and President — ACM at UMD
 :PROPERTIES:
-:ID:       145dbb0c-cf88-46e0-bc3e-052120e83978
-:ROLE:     Co-Founder
-:ORG:      ACM@UMD
-:DATES:    Sep 2023 – Present
+:ID:       5565b519-3a29-5e5a-9c0e-cd7ac67f412e
+:ROLE: Co-founder and President
+:ORG: ACM at UMD
+:DATES: Sep 2023 – Feb 2025
 :END:
-- Restarted the university chapter, launched a new website, and grew membership beyond 145 students.
-- Led workshops focused on shell scripting, AI, quantum computing, and heuristic search techniques.
+- Grew the chapter to 145+ members.
 
 * Publications
-** Quantum state reconstruction with variational quantum circuit
+** Quantum Machine Learning for State Tomography Using Classical Data
 :PROPERTIES:
-:ID:       0f86c17a-6165-4b78-9610-5d6cb3da2977
-:TITLE:    Quantum state reconstruction with variational quantum circuit
-:STATUS:   Accepted — Quantum Machine Intelligence (2025); arXiv:2507.01246
+:ID:       987c5f35-ff19-5bea-b6a1-32ffa7c270a5
+:TITLE: Quantum Machine Learning for State Tomography Using Classical Data
+:STATUS: Quantum Machine Intelligence 8, 40. 2026. Fourth of 6 authors
 :END:
-- Introduces a quantum machine learning approach to tomography for high-dimensional states.
-- Benchmarks loss landscapes, embedding strategies, and optimizer behavior across noise models.
-- Highlights scalability results enabled by custom experiment orchestration.
+
+** Qutrit CSS codes from quadratic residue codes
+:PROPERTIES:
+:ID:       b63f25e9-991d-5fe6-b8e8-132900c9e5e6
+:TITLE: Qutrit CSS codes from quadratic residue codes
+:STATUS: Manuscript in preparation. With Victor V. Albert
+:END:
 
 ** A Very Quick Guide to Special Relativity
 :PROPERTIES:
-:ID:       e7c3273b-0c2b-43d4-94fc-fca989893799
-:TITLE:    A Very Quick Guide to Special Relativity
-:STATUS:   Published — 2021
+:ID:       f0d814de-76bf-5f2e-840c-59dfe136c8cd
+:TITLE: A Very Quick Guide to Special Relativity
+:STATUS: Self-published. 2021
 :END:
-- Authored and published an accessible primer covering time dilation through mass–energy equivalence.
-- Focused on first-principles explanations for students exploring modern physics.
 
 * Skills
 ** Languages
 - Python
-- Go
-- C
 - C++
+- C
 - C#
-- JavaScript/TypeScript
-- Java
 - Rust
+- Go
+- Java
+- JavaScript
+- TypeScript
 - MATLAB
+- R
 - SQL
 - Verilog
-- R
 - Bash
-- Nix
-- Emacs Lisp
+- Lean 4
 
 ** Quantum
 - Qiskit
+- Aer
 - Cirq
 - PennyLane
 - Q#
 - Bloqade
+- ZX calculus
+- SageMath
+- Magma
+- Galois
 
-** ML
+** Numerical and ML
 - PyTorch
 - TensorFlow
 - NumPy
 - SciPy
 - scikit-learn
 - Pandas
-- SageMath
-- OpenCV
-- MPI
 - Numba
+- MPI
+- OpenCV
 
 ** Simulation
 - MAD-X
 - Elegant
-- Magma
-- Fusion 360
-- Ansys Workbench
+- pyAT
+- Ansys
 - CFD
+- Fusion 360
 
-** Tools
-- Git
-- Linux / Unix
-- Docker
+** Systems
+- Linux
 - NixOS
-- Home-Manager
-- Emacs / org-roam
-- GCP
-- Neo4j
+- Proxmox
+- Docker
 - HPC
-- Selenium
+- GCP
+- Git
+- Neo4j
+- WGPU
+- Unity
+- Unreal
 - Arduino
 
 * Certifications
-** Qiskit (v0.2x) — IBM
+** IBM Certified Associate Developer, Quantum Computation using Qiskit
 :PROPERTIES:
-:ID:       c468c5d7-e4e3-4589-a00a-1f40932f3ea4
-:NAME:     Qiskit (v0.2x)
-:ISSUER:   IBM
+:ID:       ba238881-1533-5725-8a61-06d8b44b7a2d
+:NAME: IBM Certified Associate Developer, Quantum Computation using Qiskit
+:ISSUER: IBM
 :END:
